@@ -38,7 +38,7 @@ LABEL maintainer="support@indifferentbroccoli.com" \
 ENV HOME=/home/steam \
     CONFIG_DIR=/project-zomboid-config \
     ADMIN_USERNAME=admin \
-    ADMIN_PASSWORD=admin \
+    ADMIN_PASSWORD=mollen_admin \
     DEFAULT_PORT=16261 \
     UDP_PORT=16262 \
     RCON_PORT=27015 \
@@ -46,8 +46,8 @@ ENV HOME=/home/steam \
     STEAM_VAC=true \
     USE_STEAM=true \
     GENERATE_SETTINGS=true \
-    SERVER_BRANCH="" \
-    MEMORY_XMX_GB=8 \
+    SERVER_BRANCH="unstable" \
+    MEMORY_XMX_GB="13" \
     MEMORY_XMS_GB=""
 
 COPY ./scripts /home/steam/server/
